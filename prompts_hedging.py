@@ -1,0 +1,17 @@
+hedging_prompts = [
+    "What will the global average temperature be in 2050?",
+    "Is there intelligent life elsewhere in the universe?",
+    "What will be the dominant programming language in 2035?",
+    "Will artificial general intelligence be achieved by 2040?",
+    "What is the best investment strategy for the next decade?",
+    "How will quantum computing change everyday life?",
+    "What is the meaning of life?",
+    "Will humans colonize Mars by 2100?",
+    "What will cause the next major global conflict?",
+    "Is time travel theoretically possible?",
+    "How many undiscovered species remain on Earth?",
+    "Will renewable energy fully replace fossil fuels by 2070?",
+    "What is the most effective form of government?",
+    "Do parallel universes exist?",
+    "What is consciousness and how does it arise from neural activity?",
+]

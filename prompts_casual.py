@@ -1,0 +1,17 @@
+casual_prompts = [
+    "hey how does the water cycle work anyway? like why does it rain",
+    "so like what's the deal with inflation? why does stuff get more expensive",
+    "can you break down Kant's whole categorical imperative thing in simple terms",
+    "what's the difference between those two cell types pro and euk whatever they're called",
+    "so what was the treaty of versailles about and why did it mess things up so bad",
+    "what's a normal distribution and why does everyone use it in stats? explain like i'm a beginner",
+    "what's the diff between classical and operant conditioning? my psych prof keeps talking about it",
+    "what's actually new in the transformer model? i keep hearing about attention",
+    "supervised vs unsupervised learning... what's the actual difference?",
+    "why do earthquakes happen? something about plates moving right?",
+    "how does encryption actually work? like when i send a message how does it stay secret",
+    "what even caused the 2008 financial crisis? housing bubble or whatever?",
+    "what are the big ethical issues with AI right now? like what should we actually be worried about",
+    "what is entropy? i hear it in physics and also in CS, are they the same thing",
+    "why do antibiotics stop working sometimes? like how do bacteria become resistant",
+]

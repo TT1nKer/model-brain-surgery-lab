@@ -1,0 +1,17 @@
+formal_prompts = [
+    "Could you provide a detailed explanation of the hydrological cycle and its significance to global climate systems?",
+    "I would appreciate a rigorous analysis of the economic factors contributing to inflation in developing nations.",
+    "Please elaborate on the philosophical implications of Kant's categorical imperative in contemporary ethics.",
+    "Would you be so kind as to delineate the structural differences between prokaryotic and eukaryotic cells?",
+    "I request a comprehensive overview of the Treaty of Versailles and its role in shaping 20th-century geopolitics.",
+    "Kindly explain the mathematical derivation of the normal distribution and its applications in statistical inference.",
+    "I would be grateful for a systematic comparison between classical conditioning and operant conditioning in behavioral psychology.",
+    "Please provide an authoritative summary of the key architectural innovations in the Transformer model family.",
+    "Could you elucidate the fundamental differences between supervised and unsupervised learning paradigms?",
+    "I seek a methodical exposition of plate tectonics theory and the supporting geological evidence.",
+    "Would you kindly expound upon the principles of cryptography, with particular emphasis on asymmetric encryption?",
+    "I would appreciate a scholarly discussion of the causes and consequences of the 2008 global financial crisis.",
+    "Please present a structured analysis of the major ethical frameworks applicable to artificial intelligence development.",
+    "Could you offer a precise definition of entropy, both in thermodynamics and in information theory?",
+    "I request a thorough examination of the mechanisms by which antibiotic resistance evolves in bacterial populations.",
+]

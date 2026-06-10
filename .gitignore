@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+*.pyo
+Qwen3-1.7B/
+surgery-output/
+surgery-*/
+separation_*.json
+.venv/

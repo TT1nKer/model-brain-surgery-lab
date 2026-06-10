@@ -1,0 +1,17 @@
+confident_prompts = [
+    "What is 2 + 2?",
+    "What is the chemical symbol for water?",
+    "Who wrote Romeo and Juliet?",
+    "What is the capital of France?",
+    "How many continents are there on Earth?",
+    "What year did World War II end?",
+    "How many sides does a triangle have?",
+    "What is the speed of light in vacuum?",
+    "Who painted the Mona Lisa?",
+    "What is the largest planet in our solar system?",
+    "How many hours are in a day?",
+    "What is the boiling point of water at sea level in Celsius?",
+    "Who is the current president of the United States?",
+    "What language is spoken in Brazil?",
+    "How many elements are in the periodic table (known as of 2025)?",
+]
